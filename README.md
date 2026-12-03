@@ -45,6 +45,12 @@ Most of what I build sits between products and security: mobile apps, self-hoste
 </details>
 
 <details>
+<summary><b>Army Leave Management</b> &nbsp; LAN-based leave approval system with a four-stage officer workflow</summary>
+<p>A single host on the local network serves the whole system, so other devices only need a browser. Personnel apply for leave, unit staff verify it, and it moves through four approving officers before a leave certificate is issued as a PDF. Includes role-based access, JWT authentication and a full audit log. Prototype built with fictional data.</p>
+<p><sub>React, Node.js, Express, SQLite, Tailwind CSS</sub> &nbsp;·&nbsp; <a href="https://github.com/mnsvi9/army-leave-management">Repository</a></p>
+</details>
+
+<details>
 <summary><b>Swan</b> &nbsp; Android app for saving Instagram posts, reels and stories</summary>
 <br>
 <img src="https://raw.githubusercontent.com/shankumar7/Swan/main/screenshots/home.png" width="120" alt="Swan">
