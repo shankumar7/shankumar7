@@ -86,6 +86,12 @@ Most of what I build sits between products and security: mobile apps, self-hoste
 </details>
 
 <details>
+<summary><b>SocketVault</b> &nbsp; Secure file transfer in C with raw sockets and TLS</summary>
+<p>A file vault in C on POSIX sockets: its own transfer protocol with TLS, an access token and SHA-256 checks, a hand-written HTTP API and a React dashboard. 21 end-to-end tests attack it in CI under AddressSanitizer.</p>
+<p><sub>C, OpenSSL, pthreads, React</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/SockerVault">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/socketvault">Project page</a></p>
+</details>
+
+<details>
 <summary><b>More</b> &nbsp; LendSwift, The Folio Club, Air Quality Monitor, AuraLearn</summary>
 <br>
 
