@@ -29,11 +29,19 @@ Most of what I build sits between products and security: mobile apps, self-hoste
 ### Selected work
 
 <details>
+<summary><b>SignNet II</b> &nbsp; Real-time, two-way translation between sign language and English</summary>
+<br>
+<img src="https://shankumar.is-a.dev/projects/signnet-ii/app.webp" width="420" alt="SignNet II recognising a sign and building a sentence">
+<p>Reads American Sign Language from a webcam and writes it as English, and turns typed English back into signs. It tracks both hands and the upper body, so it knows where a sign is made, not just the hand shape. 89% accuracy under grouped cross-validation, on an ordinary laptop CPU, with tests in CI.</p>
+<p><sub>Python, MediaPipe, scikit-learn, OpenCV</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/signnet-ii">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/signnet-ii">Project page</a></p>
+</details>
+
+<details>
 <summary><b>Reva</b> &nbsp; Encrypted chat for two people, hidden inside a working calculator</summary>
 <br>
 <img src="https://raw.githubusercontent.com/shankumar7/Reva/main/docs/screenshots/overview.png" width="340" alt="Reva">
 <p>Enter a code and press equals to open a private space for two: messages, photos, voice notes and voice calls. Encryption happens on the phones, and the self-hosted server only relays sealed messages. No accounts, no phone numbers, no analytics.</p>
-<p><sub>React Native, TypeScript, WebRTC, Docker</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/Reva">Repository</a></p>
+<p><sub>React Native, TypeScript, WebRTC, Docker</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/Reva">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/reva">Project page</a></p>
 </details>
 
 <details>
@@ -41,13 +49,13 @@ Most of what I build sits between products and security: mobile apps, self-hoste
 <br>
 <img src="https://raw.githubusercontent.com/shankumar7/DigiPiClock/main/docs/screenshots/clock.png" width="300" alt="DigiPiClock">
 <p>A touchscreen clock with timers and Google Tasks that also shares USB drives over the network and controls a smart fan, a TV and a desk monitor. A companion Android app handles files and remote control from anywhere.</p>
-<p><sub>Java, Python, Raspberry Pi</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/DigiPiClock">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar7.github.io/DigiPiClock/">Website</a></p>
+<p><sub>Java, Python, Raspberry Pi</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/DigiPiClock">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar7.github.io/DigiPiClock/">Website</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/digipiclock">Project page</a></p>
 </details>
 
 <details>
 <summary><b>Army Leave Management</b> &nbsp; LAN-based leave approval system with a four-stage officer workflow</summary>
-<p>A single host on the local network serves the whole system, so other devices only need a browser. Personnel apply for leave, unit staff verify it, and it moves through four approving officers before a leave certificate is issued as a PDF. Includes role-based access, JWT authentication and a full audit log. Prototype built with fictional data.</p>
-<p><sub>React, Node.js, Express, SQLite, Tailwind CSS</sub> &nbsp;·&nbsp; <a href="https://github.com/mnsvi9/army-leave-management">Repository</a></p>
+<p>A single host on the local network serves the whole system, so other devices only need a browser. Personnel apply for leave, unit staff verify it, and it moves through four approving officers before a leave certificate is issued as a PDF. Includes role-based access, JWT authentication and an audit log. Built with Manaswini Tanniru as a prototype with fictional data.</p>
+<p><sub>React, Node.js, Express, MySQL, Tailwind CSS</sub> &nbsp;·&nbsp; <a href="https://github.com/mnsvi9/army-leave-management">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/army-leave-management">Project page</a></p>
 </details>
 
 <details>
@@ -56,25 +64,25 @@ Most of what I build sits between products and security: mobile apps, self-hoste
 <img src="https://raw.githubusercontent.com/shankumar7/Swan/main/screenshots/home.png" width="120" alt="Swan">
 <img src="https://raw.githubusercontent.com/shankumar7/Swan/main/screenshots/results_dark.png" width="120" alt="Swan, dark theme">
 <p>Share a link from Instagram and save every photo and video at full resolution. Runs entirely on the phone, with light and dark themes and in-app updates.</p>
-<p><sub>Kotlin, Jetpack Compose</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/Swan">Repository</a></p>
+<p><sub>Kotlin, Jetpack Compose</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/Swan">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/swan">Project page</a></p>
 </details>
 
 <details>
 <summary><b>Skelp</b> &nbsp; Offline IPL-style player auction game for friends</summary>
 <p>One phone hosts and everyone joins over Wi-Fi or a hotspot, no internet required. Real auction rules: purses, bid increments, overseas limits, retentions and right-to-match cards.</p>
-<p><sub>TypeScript, React Native, Firebase</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/skelp">Repository</a></p>
+<p><sub>TypeScript, React Native, Firebase</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/skelp">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/skelp">Project page</a></p>
 </details>
 
 <details>
 <summary><b>ChitFlow</b> &nbsp; Mobile app for running chit fund savings groups</summary>
 <p>Tracks groups, members, monthly auctions and payments, calculates dividends and commission automatically, and keeps every organiser's phone in sync in real time.</p>
-<p><sub>React Native, Expo, Firestore</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/ChitFlow">Repository</a></p>
+<p><sub>React Native, Expo, Firestore</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/ChitFlow">Repository</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/chitflow">Project page</a></p>
 </details>
 
 <details>
 <summary><b>Snippet Scanner</b> &nbsp; Static checks for the OWASP Top 10</summary>
 <p>Scans code snippets, web pages and dependency files against 40+ rules covering all ten OWASP categories, and explains each finding with a fix. Backed by 98 automated tests.</p>
-<p><sub>Python, Flask</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/Snippet-scanner">Repository</a></p>
+<p><sub>Python, Flask</sub> &nbsp;·&nbsp; <a href="https://github.com/shankumar7/Snippet-scanner">Repository</a> &nbsp;·&nbsp; <a href="https://snippet-scanner.pages.dev">Live demo</a> &nbsp;·&nbsp; <a href="https://shankumar.is-a.dev/projects/snippet-scanner">Project page</a></p>
 </details>
 
 <details>
@@ -88,13 +96,15 @@ Most of what I build sits between products and security: mobile apps, self-hoste
 
 </details>
 
+<p><sub>Every project, with screenshots and details: <a href="https://shankumar.is-a.dev/projects">shankumar.is-a.dev/projects</a></sub></p>
+
 <br>
 
 ### Experience
 
 | Role | Organisation | Period |
 |:--|:--|--:|
-| **Founder & Full-Stack Developer** | [ClassCom](https://classcom-foryou.vercel.app) | 2025 – Present |
+| **Founder & Full-Stack Developer** | [ClassCom](https://classcom.tech) | 2025 – Present |
 | **Head, Board of Information Technology** | CMRCET Student Council | 2026 – Present |
 | **Campus Crew Lead** | HackerRank | 2026 – Present |
 | **Google Student Ambassador** | Google | 2026 – Present |
