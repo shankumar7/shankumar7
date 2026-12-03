@@ -5,7 +5,7 @@
   </picture>
 
   <p>
-    <a href="https://shankumar.me">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://shankumar.is-a.dev">Portfolio</a> &nbsp;·&nbsp;
     <a href="https://blog.shankumar.is-a.dev/">Blog</a> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/shankumar7">LinkedIn</a> &nbsp;·&nbsp;
     <a href="https://www.kaggle.com/pittashankumar">Kaggle</a> &nbsp;·&nbsp;
